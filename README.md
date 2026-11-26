@@ -1,6 +1,18 @@
 
 > Abra esta pagina en [https://litia-c.github.io/cuarzo-papiro-y-tenazas/](https://litia-c.github.io/cuarzo-papiro-y-tenazas/)
 
+## Instrucciones
+Piedra papel o tijeras, escoges tu mano y cuando agitas la microbit la cpu escogerá su mano y muestra una expresión según ha ganado, perdido o empatado.
+
+# Controles:
+* A -> Piedra
+* B -> Papel
+* A+B -> Tijeras
+
+# Expresiones:
+* Neutra -> Empate
+* Feliz -> La CPU ha ganado
+* Triste -> La CPU ha perdido
 ## Usar como extensión
 
 Este repositorio puede ser añadido como una **extensión** en MakeCode.
