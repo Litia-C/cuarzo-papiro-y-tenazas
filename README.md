@@ -4,12 +4,12 @@
 ## Instrucciones
 Piedra papel o tijeras, escoges tu mano y cuando agitas la microbit la cpu escogerá su mano y muestra una expresión según ha ganado, perdido o empatado.
 
-# Controles:
+### Controles:
 * A -> Piedra
 * B -> Papel
 * A+B -> Tijeras
 
-# Expresiones:
+### Expresiones:
 * Neutra -> Empate
 * Feliz -> La CPU ha ganado
 * Triste -> La CPU ha perdido
